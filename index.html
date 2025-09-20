@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Used Car Price Prediction</title>
+</head>
+<body>
+    <h2>Used Car Price Prediction</h2>
+    <form action="/predict" method="post">
+        Year of Manufacture: <input type="number" name="yr_mfr"><br>
+        Kilometers Run: <input type="number" name="kms_run"><br>
+        Original Price: <input type="number" name="original_price"><br>
+        Total Owners: <input type="number" name="total_owners"><br>
+        Assured Buy (0/1): <input type="number" name="assured_buy"><br>
+        Hot Listing (0/1): <input type="number" name="is_hot"><br>
+        Fitness Certificate (0/1): <input type="number" name="fitness_certificate"><br>
+        EMI Starts From: <input type="number" name="emi_starts_from"><br>
+        Booking Down Payment: <input type="number" name="booking_down_pymnt"><br>
+        Reserved (0/1): <input type="number" name="reserved"><br>
+        Warranty Available (0/1): <input type="number" name="warranty_avail"><br>
+        Fuel Type: <input type="text" name="fuel_type"><br>
+        Transmission: <input type="text" name="transmission"><br>
+        Body Type: <input type="text" name="body_type"><br>
+        Car Rating: <input type="text" name="car_rating"><br>
+        Car Availability: <input type="text" name="car_availability"><br>
+        <input type="submit" value="Predict Price">
+    </form>
+
+    {% if prediction_text %}
+        <h3>{{ prediction_text }}</h3>
+    {% endif %}
+</body>
+</html>
